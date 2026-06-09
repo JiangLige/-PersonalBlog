@@ -1,0 +1,164 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&display=swap");
+
+.popular-page {
+  --popular-fg: #1d1d1f;
+  --popular-bg: #e8e6e1;
+  --popular-muted: #86868b;
+  font-family: "DM Sans", system-ui, sans-serif;
+  background: var(--popular-bg);
+  color: var(--popular-fg);
+  min-height: 100svh;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+.popular-page img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.popular-top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background: rgba(232, 230, 225, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(29, 29, 31, 0.06);
+}
+
+.popular-top-bar a {
+  color: var(--popular-fg);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.popular-top-bar a:hover {
+  opacity: 0.65;
+}
+
+.popular-intro,
+.popular-outro {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+.popular-intro h1,
+.popular-outro h1 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  font-weight: 400;
+  line-height: 1.05;
+  max-width: 14ch;
+}
+
+.popular-sticky-cards {
+  position: relative;
+}
+
+.popular-card {
+  position: sticky;
+  top: 0;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 1.5rem 2rem;
+  box-sizing: border-box;
+}
+
+.popular-card-inner {
+  width: 100%;
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+  background: var(--popular-bg);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 24px 80px rgba(29, 29, 31, 0.08);
+  border: 1px solid rgba(29, 29, 31, 0.06);
+}
+
+@media (min-width: 900px) {
+  .popular-card-inner {
+    grid-template-columns: 1fr 1fr;
+    min-height: min(70vh, 640px);
+  }
+}
+
+.popular-card-col {
+  padding: 2rem 2rem 2.5rem;
+}
+
+@media (min-width: 900px) {
+  .popular-card-col {
+    padding: 3rem;
+  }
+}
+
+.popular-card-col--media {
+  padding: 0;
+  min-height: 280px;
+  height: 100%;
+}
+
+@media (min-width: 900px) {
+  .popular-card-col--media {
+    min-height: 100%;
+  }
+}
+
+.popular-card-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--popular-muted);
+  margin-bottom: 0.75rem;
+}
+
+.popular-card-col p.popular-card-sub {
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--popular-muted);
+  margin-bottom: 0.5rem;
+}
+
+.popular-card-col h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.popular-empty {
+  min-height: 40svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  color: var(--popular-muted);
+}

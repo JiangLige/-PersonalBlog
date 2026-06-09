@@ -1,0 +1,62 @@
+/* CareerCompass-style animated characters — layout helpers (no Tailwind required) */
+.ac-relative {
+  position: relative;
+}
+
+.ac-absolute-bottom {
+  position: absolute;
+  bottom: 0;
+  transition: all 0.7s ease-in-out;
+}
+
+.ac-flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ac-flex-row {
+  display: flex;
+}
+
+.ac-gap-6 {
+  gap: 1.5rem;
+}
+
+.ac-gap-8 {
+  gap: 2rem;
+}
+
+.ac-rounded-full {
+  border-radius: 9999px;
+}
+
+.ac-eye-shell {
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+  overflow: hidden;
+}
+
+.ac-transition-fast {
+  transition: transform 0.1s ease-out;
+}
+
+.ac-transition-face {
+  transition: all 0.7s ease-in-out;
+}
+
+.ac-transition-pupil-row {
+  transition: all 0.2s ease-out;
+}
+
+.ac-mouth {
+  position: absolute;
+  width: 5rem;
+  height: 4px;
+  background-color: #2d2d2d;
+  border-radius: 9999px;
+  transition: all 0.2s ease-out;
+}

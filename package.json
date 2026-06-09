@@ -1,0 +1,19 @@
+{
+  "name": "personalblog",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/frontend",
+    "apps/frontend-next",
+    "apps/backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev:frontend & npm run dev:backend",
+    "dev:frontend": "npm -w frontend-next run dev",
+    "dev:frontend-vite": "npm -w frontend run dev",
+    "build:frontend": "npm -w frontend-next run build",
+    "build:frontend-vite": "npm -w frontend run build",
+    "dev:backend": "npm -w backend run dev",
+    "build:backend": "npm -w backend run build"
+  }
+}

@@ -1,0 +1,118 @@
+/* Admin Layout Styles */
+
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #eef1f6;
+  --bd-bg: #eef1f6;
+  --bd-card: #ffffff;
+  --bd-ink: #1a1d26;
+  --bd-muted: #8b92a5;
+  --bd-faint: #b4bac8;
+  --bd-border: rgba(26, 29, 38, 0.06);
+  --bd-accent: #e85d3a;
+  --bd-accent-soft: rgba(232, 93, 58, 0.12);
+  --bd-navy: #1e2a3a;
+  --bd-blue: #4a7fd4;
+  --bd-blue-soft: rgba(74, 127, 212, 0.12);
+  --bd-orange-soft: rgba(232, 93, 58, 0.15);
+  --bd-radius: 28px;
+  --bd-radius-sm: 16px;
+  --bd-shadow: 0 8px 32px rgba(26, 29, 38, 0.06);
+  --bd-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans SC', sans-serif;
+  font-family: var(--bd-font);
+  color: var(--bd-ink);
+}
+
+.admin-sidebar {
+  width: 260px;
+  background: var(--bd-card);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  border-right: 1px solid var(--bd-border);
+  flex-shrink: 0;
+}
+
+.sidebar-brand {
+  margin-bottom: 8px;
+}
+
+.sidebar-logo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.sidebar-title {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 16px;
+  color: var(--bd-muted);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sidebar-link:hover {
+  background: var(--bd-bg);
+  color: var(--bd-ink);
+}
+
+.sidebar-link.active {
+  background: var(--bd-accent-soft);
+  color: var(--bd-accent);
+  font-weight: 600;
+}
+
+.admin-main {
+  flex: 1;
+  padding: 32px;
+  overflow: auto;
+}
+
+/* Reuse existing blog dashboard styles */
+.bd-root {
+  flex: 1;
+  min-height: auto;
+}
+
+.bd-main {
+  padding: 0;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .admin-layout {
+    flex-direction: column;
+  }
+  
+  .admin-sidebar {
+    width: 100%;
+    flex-direction: row;
+    padding: 16px;
+    border-right: none;
+    border-bottom: 1px solid var(--bd-border);
+  }
+  
+  .sidebar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,142 @@
+.search-bar-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border-radius: 20px;
+  border: 2px solid transparent;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  position: relative;
+}
+
+/* 展开状态 */
+.search-bar-container.expanded .search-form {
+  width: 280px;
+  background: #ffffff;
+  border-color: #e0e0e0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 搜索图标 */
+.search-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 50%;
+}
+
+.search-icon:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: #333;
+}
+
+.search-bar-container.expanded .search-icon {
+  color: #999;
+}
+
+/* 搜索输入框 */
+.search-input {
+  flex: 1;
+  width: 0;
+  height: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  color: #333;
+  outline: none;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.search-bar-container.expanded .search-input {
+  width: auto;
+  padding: 0 8px;
+  opacity: 1;
+}
+
+.search-input::placeholder {
+  color: #999;
+}
+
+/* 清除按钮 */
+.clear-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  padding: 0;
+  margin-right: 4px;
+  background: transparent;
+  border: none;
+  color: #999;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+.search-bar-container.expanded .clear-btn {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.clear-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: #666;
+}
+
+/* 搜索提交按钮 */
+.search-submit-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  padding: 0;
+  margin-right: 4px;
+  background: #333;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+.search-bar-container.expanded .search-submit-btn {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.search-submit-btn:hover {
+  background: #555;
+  transform: scale(1.1);
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .search-bar-container.expanded .search-form {
+    width: 220px;
+  }
+}
